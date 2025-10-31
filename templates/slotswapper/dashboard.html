@@ -1,0 +1,59 @@
+{% extends 'slotswapper/base.html' %}
+
+{% block content %}
+<div class="row">
+<div class="col-md-7">
+<div class="card shadow-sm">
+<div class="card-body" id="events-list">
+<!-- events loaded here -->
+</div>
+</div>
+</div>
+<div class="col-md-5">
+<div class="card shadow-sm">
+<div class="card-body">
+<h5>Create Event</h5>
+<form id="create-event-form">
+<div class="mb-2">
+<label class="form-label">Title</label>
+<input id="ev-title" class="form-control" required>
+</div>
+<div class="mb-2">
+<label class="form-label">Start (ISO)</label>
+<input id="ev-start" class="form-control" placeholder="2025-11-04T10:00:00Z" required>
+</div>
+<div class="mb-2">
+<label class="form-label">End (ISO)</label>
+<input id="ev-end" class="form-control" placeholder="2025-11-04T11:00:00Z" required>
+</div>
+<div class="d-grid mt-2"><button class="btn btn-success">Create</button></div>
+</form>
+<div id="create-error" class="text-danger mt-2"></div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- Swap modal -->
+<div class="modal fade" id="swapModal" tabindex="-1" aria-hidden="true">
+<div class="modal-dialog modal-lg">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title">Request Swap</h5>
+<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<p id="modal-target"></p>
+<div id="modal-my-swappables"></div>
+</div>
+<div class="modal-footer">
+<button id="modal-request" class="btn btn-primary">Send Request</button>
+<button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+</div>
+</div>
+</div>
+</div>
+
+
+{% endblock %}

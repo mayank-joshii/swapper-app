@@ -1,0 +1,6 @@
+/* subtle, sober styles */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.card { border-radius: 12px; }
+.navbar-brand { font-size: 1.1rem; }
+.event-card { margin-bottom: 0.5rem; }
+.small-muted { color: #6c757d; font-size: 0.9rem; }

@@ -1,0 +1,49 @@
+{% extends 'slotswapper/base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+<div class="col-md-7">
+<div class="card shadow-sm">
+<div class="card-body">
+<h5 class="card-title">Create an account</h5>
+<form id="signup-form">
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">Username</label>
+<input type="text" id="signup-username" class="form-control" required>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">Email</label>
+<input type="email" id="signup-email" class="form-control">
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">First name</label>
+<input type="text" id="signup-first" class="form-control">
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">Last name</label>
+<input type="text" id="signup-last" class="form-control">
+</div>
+</div>
+<div class="row">
+<div class="col-md-6 mb-3">
+<label class="form-label">Password</label>
+<input type="password" id="signup-pass" class="form-control" required>
+</div>
+<div class="col-md-6 mb-3">
+<label class="form-label">Confirm</label>
+<input type="password" id="signup-pass2" class="form-control" required>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center">
+<button class="btn btn-primary">Sign up</button>
+<a href="/login/">Already have an account?</a>
+</div>
+</form>
+<div id="signup-error" class="text-danger mt-3"></div>
+</div>
+</div>
+</div>
+</div>
+{% endblock %}
